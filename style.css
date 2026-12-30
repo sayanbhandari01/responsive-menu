@@ -57,8 +57,6 @@ h1 {
     background-color: lightyellow;
 }
 
-
-/* Tablet */
 @media (min-width: 768px) and (max-width: 991px) {
     .container {
         flex-wrap: wrap;
@@ -73,7 +71,6 @@ h1 {
     }
 }
 
-/* Mobile */
 @media (max-width: 767px) {
     .container {
         flex-direction: column;
