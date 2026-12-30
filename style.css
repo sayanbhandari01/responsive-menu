@@ -46,6 +46,17 @@ h1 {
       font-family: Verdana, sans-serif;
    
 }
+.menu-section:nth-child(1) {
+    background-color: lightpink;
+}
+
+.menu-section:nth-child(2) {
+    background-color: lightblue;
+}
+
+.menu-section:nth-child(3) {
+    background-color: lightyellow;
+}
 
 /* Tablet */
 @media (min-width: 768px) and (max-width: 991px) {
